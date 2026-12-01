@@ -1,5 +1,7 @@
 # Sermon-Sharing
 
+> 📚 本系列收录于《高性价比人生指南》总目录 → [HowToLiveBetter](https://github.com/Ezra-Zhao/HowToLiveBetter)
+
 讲道稿分享。每周一篇，旧稿也排好队慢慢往前发。
 
 Weekly sermon manuscripts, shared for learning and ministry. New and archived manuscripts, released one a week.
